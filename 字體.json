@@ -1,0 +1,20 @@
+{
+  "replacement_rules": [
+    {
+      "name": "\u5b57\u9ad4",
+      "replace_ids": [
+        12187342816,
+        12187354260,
+        12187288714,
+        12187320363,
+        12187280273,
+        12187303601,
+        12187262242,
+        12187271237
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://raw.githubusercontent.com/MJClan/-/main/AkayaKanadaka-Regular.ttf"
+    }
+  ]
+}

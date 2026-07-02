@@ -1,0 +1,21 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Profile 1",
+      "replace_ids": [
+        124796745676624
+      ],
+      "mode": "id",
+      "enabled": true
+    },
+    {
+      "name": "Profile 2",
+      "replace_ids": [
+        135989547473439,
+        135989547473439
+      ],
+      "mode": "id",
+      "enabled": true
+    }
+  ]
+}

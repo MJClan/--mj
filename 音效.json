@@ -1,0 +1,26 @@
+{
+  "replacement_rules": [
+    {
+      "name": "\u6253\u64ca\u97f3\u6548",
+      "replace_ids": [
+        13110130082,
+        16537337310,
+        16537449730
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "D:\\hitmarker\\hit sound\\OsuHitSound.MP3"
+    },
+    {
+      "name": "\u64ca\u6bba\u97f3\u6548",
+      "replace_ids": [
+        16530229616,
+        16530229541,
+        16530229695
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "D:\\hitmarker\\kill sound\\saataa-andagii-osaka.mp3"
+    }
+  ]
+}
